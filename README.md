@@ -30,3 +30,4 @@ Open https://abababala.github.io/Campaign-site/admin.html , choose Sign in with 
 - Share previews (the image and text WhatsApp or X show when the link is pasted) are NOT editable in the admin. Those apps do not run JavaScript. Edit the og: lines at the top of index.html instead.
 - Fonts come from Google Fonts. The admin lists a few; to add another, add its exact name to the lists in config.yml.
 - Check that your donation details and campaign wording meet the rules that apply to your candidate before going public.
+ 
