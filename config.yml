@@ -1,0 +1,773 @@
+backend:
+  name: github
+  repo: abababala/Campaign-site
+  branch: main
+media_folder: assets/uploads
+public_folder: assets/uploads
+locale: en
+collections:
+- name: site
+  label: Site
+  files:
+  - name: settings
+    label: Settings and content
+    file: settings.json
+    format: json
+    fields:
+    - name: site
+      label: Candidate and party
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: title
+        label: Title
+        widget: Browser tab title
+        required: false
+      - name: candidate
+        label: Candidate
+        widget: Candidate name
+        required: false
+      - name: office
+        label: Office
+        widget: Office and race
+        required: false
+      - name: party
+        label: Party
+        widget: Party name
+        required: false
+      - name: logo
+        label: Logo or party flag
+        widget: image
+        required: false
+      - name: favicon
+        label: Favicon
+        widget: image
+        required: false
+    - name: theme
+      label: 'Look: colors, fonts, frames'
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: bg
+        label: Background
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: text
+        label: Text
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: accent
+        label: Accent
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: accent2
+        label: Accent 2
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: highlight
+        label: Highlight
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: paper
+        label: Card paper
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: headingFont
+        label: Heading font
+        widget: select
+        required: false
+        options:
+        - Bowlby One
+        - Archivo Black
+        - DM Serif Display
+        - Fraunces
+        - Rubik Mono One
+        - Anton
+      - name: bodyFont
+        label: Body font
+        widget: select
+        required: false
+        options:
+        - Work Sans
+        - DM Sans
+        - Lora
+        - Source Sans 3
+        - Nunito
+      - name: handFont
+        label: Handwritten font
+        widget: select
+        required: false
+        options:
+        - Permanent Marker
+        - Caveat
+        - Gochi Hand
+        - Rock Salt
+        - Kalam
+      - name: grain
+        label: Paper grain
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 0.8
+        step: 0.05
+      - name: radius
+        label: Corner roundness (px)
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 24
+        step: 1
+      - name: frame
+        label: Photo frame
+        widget: select
+        required: false
+        options:
+        - tape
+        - polaroid
+        - torn
+        - plain
+      - name: motion
+        label: Animations on
+        widget: boolean
+        required: false
+        default: true
+    - name: maintenance
+      label: Coming soon mode
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Hide site behind a message
+        widget: boolean
+        required: false
+        default: false
+      - name: message
+        label: text
+        widget: Message
+        required: false
+        hint: Add ?preview=1 to the site address to still see the real site.
+    - name: banner
+      label: Announcement banner
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show banner
+        widget: boolean
+        required: false
+        default: true
+      - name: text
+        label: Text
+        widget: Text
+        required: false
+      - name: link
+        label: Link
+        widget: Link
+        required: false
+      - name: link_label
+        label: Link label
+        widget: Link label
+        required: false
+    - name: hero
+      label: Hero
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: mode
+        label: Style
+        widget: select
+        required: false
+        options:
+        - collage
+        - carousel
+        - single
+      - name: headline
+        label: Headline
+        widget: Headline
+        required: false
+      - name: subtext
+        label: text
+        widget: Subtext
+        required: false
+      - name: align
+        label: Text position
+        widget: select
+        required: false
+        options:
+        - left
+        - center
+        - right
+      - name: bgColor
+        label: Background color
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: overlay
+        label: Photo darkness (carousel/single)
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 0.9
+        step: 0.05
+      - name: interval
+        label: Seconds per slide
+        widget: number
+        required: false
+        value_type: float
+        min: 2
+        max: 15
+        step: 1
+      - name: stamp
+        label: Stamp
+        widget: Stamp text (collage)
+        required: false
+      - name: images
+        label: Hero photos
+        widget: list
+        required: false
+        fields:
+        - name: image
+          label: Photo
+          widget: image
+          required: false
+        - name: caption
+          label: Caption
+          widget: Caption
+          required: false
+        - name: tilt
+          label: Tilt (degrees)
+          widget: number
+          required: false
+          value_type: float
+          min: -15
+          max: 15
+          step: 1
+        - name: size
+          label: Size (collage)
+          widget: select
+          required: false
+          options:
+          - label: Small
+            value: s
+          - label: Medium
+            value: m
+          - label: Large
+            value: l
+        summary: '{{caption}}'
+      - name: buttons
+        label: Buttons
+        widget: list
+        required: false
+        fields:
+        - name: label
+          label: Label
+          widget: Label
+          required: false
+        - name: link
+          label: Link
+          widget: Link
+          required: false
+          hint: '#join, #donate or a full web address'
+        - name: style
+          label: Style
+          widget: select
+          required: false
+          options:
+          - solid
+          - outline
+        summary: '{{label}}'
+    - name: countdown
+      label: Countdown clock
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show countdown
+        widget: boolean
+        required: false
+        default: true
+      - name: label
+        label: Label
+        widget: Label
+        required: false
+      - name: target
+        label: Target
+        widget: Target date and time
+        required: false
+        hint: 'Format: 2027-03-01T08:00:00+01:00'
+      - name: end_text
+        label: End text
+        widget: Text when it reaches zero
+        required: false
+    - name: clock
+      label: Live clock
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show live clock
+        widget: boolean
+        required: false
+        default: false
+      - name: timezone
+        label: Timezone
+        widget: Timezone
+        required: false
+        hint: For example Africa/Lagos
+    - name: ticker
+      label: Scrolling slogan ticker
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show ticker
+        widget: boolean
+        required: false
+        default: true
+      - name: text
+        label: Text
+        widget: Text
+        required: false
+      - name: speed
+        label: Seconds per loop (higher is slower)
+        widget: number
+        required: false
+        value_type: float
+        min: 8
+        max: 80
+        step: 1
+    - name: sticky
+      label: Mobile Join and Donate bar
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show on phones
+        widget: boolean
+        required: false
+        default: true
+    - name: share
+      label: WhatsApp share link in footer
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show
+        widget: boolean
+        required: false
+        default: true
+      - name: text
+        label: Text
+        widget: Message that goes with the link
+        required: false
+    - name: sections
+      label: 'Sections: order, on/off, look'
+      widget: list
+      required: false
+      fields:
+      - name: id
+        label: Section
+        widget: select
+        required: false
+        options:
+        - about
+        - priorities
+        - quotes
+        - news
+        - events
+        - gallery
+        - volunteer
+        - join
+        - donate
+        - faq
+      - name: enabled
+        label: Show section
+        widget: boolean
+        required: false
+        default: true
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: nav
+        label: Nav
+        widget: Menu label
+        required: false
+      - name: bg
+        label: Background color
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: color
+        label: Text color
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: image
+        label: Background photo
+        widget: image
+        required: false
+      summary: '{{title}}'
+      hint: Drag to reorder. Each section can have its own colors or background photo.
+    - name: about
+      label: About the candidate
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: body
+        label: text
+        widget: Story
+        required: false
+      - name: quote
+        label: Quote
+        widget: Pull quote
+        required: false
+      - name: photo
+        label: Candidate photo
+        widget: image
+        required: false
+    - name: stats
+      label: Number blocks
+      widget: list
+      required: false
+      fields:
+      - name: number
+        label: Number
+        widget: Number
+        required: false
+      - name: label
+        label: Label
+        widget: Label
+        required: false
+      summary: '{{label}}'
+    - name: priorities
+      label: Priorities
+      widget: list
+      required: false
+      fields:
+      - name: icon
+        label: Icon
+        widget: Emoji or symbol
+        required: false
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: text
+        label: text
+        widget: Text
+        required: false
+      summary: '{{title}}'
+    - name: quotes
+      label: Supporter notes
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Name
+        required: false
+      - name: text
+        label: text
+        widget: Quote
+        required: false
+      summary: '{{name}}'
+    - name: gallery
+      label: Gallery
+      widget: list
+      required: false
+      fields:
+      - name: image
+        label: Photo
+        widget: image
+        required: false
+      - name: caption
+        label: Caption
+        widget: Caption
+        required: false
+      summary: '{{caption}}'
+    - name: faq
+      label: FAQ
+      widget: list
+      required: false
+      fields:
+      - name: q
+        label: Q
+        widget: Question
+        required: false
+      - name: a
+        label: text
+        widget: Answer
+        required: false
+      summary: '{{q}}'
+    - name: forms
+      label: Forms
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: join
+        label: Join form
+        widget: object
+        required: false
+        collapsed: true
+        fields: &id001
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: text
+          widget: Intro text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces, e.g. full_name
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - textarea
+            - select
+            - checkbox
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated. Only for dropdown.
+          summary: '{{label}}'
+      - name: volunteer
+        label: Volunteer form
+        widget: object
+        required: false
+        collapsed: true
+        fields: *id001
+    - name: donate
+      label: Donations
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: mode
+        label: Show
+        widget: select
+        required: false
+        options:
+        - both
+        - bank
+        - link
+      - name: intro
+        label: text
+        widget: Intro text
+        required: false
+      - name: bank
+        label: Bank details
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: bank
+          label: Bank
+          widget: Bank
+          required: false
+        - name: name
+          label: Name
+          widget: Account name
+          required: false
+        - name: number
+          label: Number
+          widget: Account number
+          required: false
+        - name: note
+          label: text
+          widget: Note
+          required: false
+      - name: link
+        label: Payment link
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: label
+          label: Label
+          widget: Button label
+          required: false
+        - name: url
+          label: Url
+          widget: Link
+          required: false
+    - name: footer
+      label: Footer
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: contact
+        label: text
+        widget: Contact lines
+        required: false
+      - name: legal
+        label: text
+        widget: Legal and registration text
+        required: false
+      - name: links
+        label: Links
+        widget: list
+        required: false
+        fields:
+        - name: label
+          label: Label
+          widget: Label
+          required: false
+        - name: url
+          label: Url
+          widget: Link
+          required: false
+        summary: '{{label}}'
+  - name: news
+    label: News
+    file: news.json
+    format: json
+    fields:
+    - name: items
+      label: News posts
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: date
+        label: Date
+        widget: Date
+        required: false
+        hint: YYYY-MM-DD
+      - name: category
+        label: Category
+        widget: Category
+        required: false
+      - name: image
+        label: Photo
+        widget: image
+        required: false
+      - name: summary
+        label: text
+        widget: Summary
+        required: false
+      - name: body
+        label: text
+        widget: Full text
+        required: false
+      - name: link
+        label: Link
+        widget: Link to full story
+        required: false
+      summary: '{{title}}'
+  - name: events
+    label: Events
+    file: events.json
+    format: json
+    fields:
+    - name: items
+      label: Events
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: date
+        label: Date
+        widget: Date and time
+        required: false
+        hint: 'Format: 2027-01-15T16:00:00+01:00. Past events hide automatically.'
+      - name: location
+        label: Location
+        widget: Location
+        required: false
+      - name: text
+        label: text
+        widget: Details
+        required: false
+      - name: image
+        label: Photo
+        widget: image
+        required: false
+      - name: rsvp
+        label: Rsvp
+        widget: RSVP link
+        required: false
+      - name: map
+        label: Map
+        widget: Map link
+        required: false
+      - name: keep_past
+        label: Keep showing after the date
+        widget: boolean
+        required: false
+        default: false
+      summary: '{{title}}'

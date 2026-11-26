@@ -1,0 +1,357 @@
+{
+  "site": {
+    "title": "Candidate Name for Office",
+    "candidate": "Candidate Name",
+    "office": "Office Sought",
+    "party": "Party Name",
+    "logo": "",
+    "favicon": ""
+  },
+  "theme": {
+    "bg": "#cfae83",
+    "text": "#1d1a16",
+    "accent": "#e5412d",
+    "accent2": "#2c6e49",
+    "highlight": "#f4c02e",
+    "paper": "#fbf7ee",
+    "headingFont": "Bowlby One",
+    "bodyFont": "Work Sans",
+    "handFont": "Permanent Marker",
+    "grain": 0.3,
+    "radius": 3,
+    "frame": "tape",
+    "motion": true
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": "Our new site is coming soon."
+  },
+  "banner": {
+    "enabled": true,
+    "text": "Placeholder announcement goes here.",
+    "link": "#join",
+    "link_label": "Join us"
+  },
+  "hero": {
+    "mode": "collage",
+    "headline": "Your campaign headline goes here",
+    "subtext": "One or two plain sentences on why this campaign matters to the people reading.",
+    "align": "left",
+    "bgColor": "",
+    "overlay": 0.35,
+    "interval": 5,
+    "stamp": "VOTE",
+    "images": [
+      {
+        "image": "",
+        "caption": "Photo 1",
+        "tilt": -4,
+        "size": "l"
+      },
+      {
+        "image": "",
+        "caption": "Photo 2",
+        "tilt": 3,
+        "size": "m"
+      },
+      {
+        "image": "",
+        "caption": "Photo 3",
+        "tilt": -2,
+        "size": "m"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Join the movement",
+        "link": "#join",
+        "style": "solid"
+      },
+      {
+        "label": "Give",
+        "link": "#donate",
+        "style": "outline"
+      }
+    ]
+  },
+  "countdown": {
+    "enabled": true,
+    "label": "Placeholder date: change me",
+    "target": "2027-03-01T08:00:00+01:00",
+    "end_text": "Today is the day"
+  },
+  "clock": {
+    "enabled": false,
+    "timezone": "Africa/Lagos"
+  },
+  "ticker": {
+    "enabled": true,
+    "text": "Placeholder slogan one * Placeholder slogan two * Placeholder slogan three *",
+    "speed": 25
+  },
+  "sticky": {
+    "enabled": true
+  },
+  "share": {
+    "enabled": true,
+    "text": "Have a look at this campaign:"
+  },
+  "sections": [
+    {
+      "id": "about",
+      "enabled": true,
+      "title": "Meet the candidate",
+      "nav": "About",
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "priorities",
+      "enabled": true,
+      "title": "What we will do",
+      "nav": "Priorities",
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "quotes",
+      "enabled": true,
+      "title": "What people are saying",
+      "nav": "Voices",
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "news",
+      "enabled": true,
+      "title": "News and updates",
+      "nav": "News",
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "events",
+      "enabled": true,
+      "title": "Come meet us",
+      "nav": "Events",
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "gallery",
+      "enabled": true,
+      "title": "On the ground",
+      "nav": "Gallery",
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "volunteer",
+      "enabled": true,
+      "title": "Volunteer with us",
+      "nav": "Volunteer",
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "join",
+      "enabled": true,
+      "title": "Join the campaign",
+      "nav": "Join",
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "donate",
+      "enabled": true,
+      "title": "Support the campaign",
+      "nav": "Donate",
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "faq",
+      "enabled": true,
+      "title": "Questions",
+      "nav": "FAQ",
+      "bg": "",
+      "color": "",
+      "image": ""
+    }
+  ],
+  "about": {
+    "body": "Placeholder paragraph about the candidate: where they grew up, what they have done, and why they are running.\nA second short paragraph goes here.",
+    "quote": "A short line in the candidate's own voice.",
+    "photo": ""
+  },
+  "stats": [
+    {
+      "number": "00",
+      "label": "Placeholder number"
+    },
+    {
+      "number": "00",
+      "label": "Another number"
+    }
+  ],
+  "priorities": [
+    {
+      "icon": "*",
+      "title": "Priority one",
+      "text": "Placeholder text."
+    },
+    {
+      "icon": "*",
+      "title": "Priority two",
+      "text": "Placeholder text."
+    },
+    {
+      "icon": "*",
+      "title": "Priority three",
+      "text": "Placeholder text."
+    }
+  ],
+  "quotes": [
+    {
+      "name": "Placeholder name",
+      "text": "A short supporter comment goes here."
+    },
+    {
+      "name": "Another name",
+      "text": "Another short comment."
+    }
+  ],
+  "gallery": [
+    {
+      "image": "",
+      "caption": "Placeholder 1"
+    },
+    {
+      "image": "",
+      "caption": "Placeholder 2"
+    },
+    {
+      "image": "",
+      "caption": "Placeholder 3"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Placeholder question?",
+      "a": "Placeholder answer."
+    }
+  ],
+  "forms": {
+    "join": {
+      "enabled": true,
+      "intro": "Add your name and we will keep you updated.",
+      "button": "Join now",
+      "success": "Thank you. You are in.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Full name",
+          "name": "full_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Email",
+          "name": "email",
+          "type": "email",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Ward or area",
+          "name": "area",
+          "type": "text",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "I agree to be contacted",
+          "name": "consent",
+          "type": "checkbox",
+          "required": true,
+          "options": ""
+        }
+      ]
+    },
+    "volunteer": {
+      "enabled": true,
+      "intro": "Tell us how you can help.",
+      "button": "Sign me up",
+      "success": "Thank you. We will be in touch.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Full name",
+          "name": "full_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "How would you like to help?",
+          "name": "role",
+          "type": "select",
+          "required": true,
+          "options": "Door to door,Events,Social media,Transport,Other"
+        },
+        {
+          "label": "Message",
+          "name": "message",
+          "type": "textarea",
+          "required": false,
+          "options": ""
+        }
+      ]
+    }
+  },
+  "donate": {
+    "mode": "both",
+    "intro": "Placeholder text about how contributions are used.",
+    "bank": {
+      "bank": "Bank name",
+      "name": "Account name",
+      "number": "0000000000",
+      "note": "Placeholder note."
+    },
+    "link": {
+      "label": "Donate now",
+      "url": ""
+    }
+  },
+  "footer": {
+    "contact": "Office address, phone and email go here.",
+    "legal": "Placeholder legal and registration text.",
+    "links": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "title": "Placeholder news post",
+      "date": "2026-11-26",
+      "category": "Update",
+      "image": "",
+      "summary": "A one-line summary.",
+      "body": "Full text goes here.",
+      "link": ""
+    }
+  ]
+}
